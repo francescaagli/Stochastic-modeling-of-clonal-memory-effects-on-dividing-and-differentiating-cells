@@ -5,7 +5,7 @@ Clonal memory is defined as the inheritance of cellular properties across multip
 
 ## Repository structure
 
-The repository is organized into three main folders:
+The repository is organized into three main folders.
 
 ### 1. division times distribution
 This folder contains experimental data of cell division from *Donada et al. (2025)*, together with their analysis to obtain the log-normal distribution parameters used in the simulations:
