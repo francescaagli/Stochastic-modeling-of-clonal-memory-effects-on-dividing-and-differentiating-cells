@@ -9,19 +9,19 @@ The repository is organized into three main folders.
 
 ### 1. division times distribution
 This folder contains experimental data of cell division from *Donada et al. (2025)*, together with their analysis to obtain the log-normal distribution parameters used in the simulations:
-- `Merged_bone_marrow.xlsx` – Experimental division times measured in bone marrow.
-- `Merged_cord_blood.xlsx` – Experimental division times measured in cord blood.
-- `lognormal_fit.ipynb` – Jupyter notebook with experimental data fits.
+- `Merged_bone_marrow.xlsx` – Experimental division times measured in bone marrow;
+- `Merged_cord_blood.xlsx` – Experimental division times measured in cord blood;
+- `lognormal_fit.ipynb` – Jupyter notebook with experimental data fits;
 - `lognormal_fit.html` – HTML version of the notebook.
 
 ### 2. memory
 This folder contains the Python code used to simulate and analyse the system in the **presence clonal memory**:
-- `simulations_with_memory.ipynb` – Jupyter notebook.
-- `simulations_with_memory.html` – HTML version of the notebook.
+- `simulations_with_memory.ipynb` – Jupyter notebook;
+- `simulations_with_memory.html` – HTML version of the notebook;
 - `simulation_results_MEMORY_True_changing_N_and_N0.jsonl` – simulation data for different values of the final population size ($N$) and initial population size ($N_0$).
 
 ### 3. no memory
 This folder contains the Python code used to simulate and analyse the system in the **absence of clonal memory**:
-- `simulations_without_memory.ipynb` – Jupyter notebook.
-- `simulations_without_memory.html` – HTML version of the notebook.
+- `simulations_without_memory.ipynb` – Jupyter notebook;
+- `simulations_without_memory.html` – HTML version of the notebook;
 - `simulation_results_MEMORY_False_changing_N_and_N0.jsonl` – simulation data for different values of the final population size ($N$) and initial population size ($N_0$).
